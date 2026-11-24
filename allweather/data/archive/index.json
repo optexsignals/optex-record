@@ -1798,5 +1798,19 @@
 "day": -4.42,
 "spx_day": -3.69,
 "n_orders": 6
+},
+{
+"asof": "2026-11-23",
+"next_session": "2026-11-24",
+"call": "no big call",
+"optex": -50.0,
+"net_target_next": 0.0,
+"net_next": -0.0,
+"lv_next": 22.8,
+"har_next": 5.8,
+"nq_next": -28.6,
+"day": 7.27,
+"spx_day": 4.73,
+"n_orders": 4
 }
 ]
