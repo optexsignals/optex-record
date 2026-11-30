@@ -1,0 +1,49 @@
+{
+ "model": "OptEx combined (LT 9 + ST)",
+ "asof": "2026-11-30",
+ "published_utc": "2026-11-30T21:00:13Z",
+ "preview": false,
+ "provisional": true,
+ "built_utc": "2026-11-30T21:00:26Z",
+ "fast": true,
+ "position": -100.0,
+ "previous": -50.0,
+ "previous_date": "2026-11-27",
+ "previous_since": "2026-11-27",
+ "last_change": {
+  "date": "2026-11-30",
+  "from": -50.0,
+  "to": -100.0
+ },
+ "position_lo": 0.0,
+ "previous_lo": 0.0,
+ "previous_since_lo": "2026-11-23",
+ "last_change_lo": {
+  "date": "2026-11-23",
+  "from": 120.0,
+  "to": 0.0
+ },
+ "shared_since": "2023-10-10",
+ "parts": {
+  "lt": 0.0,
+  "st": 0.0,
+  "short": -100.0
+ },
+ "parts_previous": {
+  "lt": 0.0,
+  "st": 0.0,
+  "short": -50.0
+ },
+ "lt_score": 1,
+ "lt_max": 9,
+ "st_score": 0,
+ "vol10": 51.3,
+ "qqq_close": 657.9,
+ "day": {
+  "model": -0.5307,
+  "model_lo": 0.0,
+  "qqq": 1.06,
+  "spx": 0.6435
+ },
+ "run": "close"
+}
