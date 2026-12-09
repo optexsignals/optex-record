@@ -1938,5 +1938,19 @@
 "day": 1.34,
 "spx_day": -1.01,
 "n_orders": 1
+},
+{
+"asof": "2026-12-08",
+"next_session": "2026-12-09",
+"call": "big short",
+"optex": -100.0,
+"net_target_next": -73.3,
+"net_next": -73.3,
+"lv_next": 23.2,
+"har_next": 0.0,
+"nq_next": -96.5,
+"day": -0.16,
+"spx_day": 0.48,
+"n_orders": 2
 }
 ]
