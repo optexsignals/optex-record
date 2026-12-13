@@ -17,4 +17,29 @@ Market Timing files should be committed at or just after 16:00 New York time (13
 - **Corrections.** The Market Timing model is re-run overnight on final data. If that changes a published position, the change is a separate, labelled commit ("correction"). The original stays in the history.
 - **All-Weather, before 2 November 2026.** Files dated 1 June to 29 October 2026 were rebuilt after the fact when the site launched. They carry `"reconstructed": true` and have no publish time. Only files without that flag were published live.
 
+## OPTEX Enhanced (subscriber model): commit now, reveal after a month
+
+OPTEX Enhanced positions go to paying subscribers only, so they cannot be published on the day. Instead, every run
+(the close, the 16:16 recheck and the midnight check) publishes a **fingerprint** of the record subscribers hold:
+
+- `enhanced/commitments/<date>.<run>.json`: the SHA-256 hash of that day's record, committed at the time of the run.
+  The record contains a random 64-character secret (`salt`), so the hash gives nothing away, even though there are only
+  four possible positions.
+- `enhanced/reveals/<date>.<run>.json`: the full record, secret included, added about one month later (when the
+  one-month-behind site at [optexmodel.com/enhanced](https://optexmodel.com/enhanced/archive.html) reaches that date).
+
+**How to check a day.** Hash the revealed record in canonical form (keys sorted, no spaces, UTF-8) and compare it to the
+commitment. The commitment's first commit shows when it was published, so the record existed then and was not changed
+after the fact. In Python:
+
+```python
+import hashlib, json
+rec = json.load(open("enhanced/reveals/2026-12-14.close.json"))
+com = json.load(open("enhanced/commitments/2026-12-14.close.json"))
+h = hashlib.sha256(json.dumps(rec, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode()).hexdigest()
+print(h == com["sha256"])
+```
+
+The archive page on the site runs the same check in your browser ("Verify").
+
 For information only. Not investment advice.
