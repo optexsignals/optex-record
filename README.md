@@ -23,10 +23,9 @@ OPTEX Enhanced positions go to paying subscribers only, so they cannot be publis
 (the close, the 16:16 recheck and the midnight check) publishes a **fingerprint** of the record subscribers hold:
 
 - `enhanced/commitments/<date>.<run>.json`: the SHA-256 hash of that day's record, committed at the time of the run.
-  The record contains a random 64-character secret (`salt`), so the hash gives nothing away, even though there are only
-  four possible positions.
+  The record contains a random 64-character secret (`salt`), so the hash gives nothing away.
 - `enhanced/reveals/<date>.<run>.json`: the full record, secret included, added about one month later (when the
-  one-month-behind site at [optexmodel.com/enhanced](https://optexmodel.com/enhanced/archive.html) reaches that date).
+  one-month-behind site at [optexmodel.com/enhanced](https://optexmodel.com/enhanced/) reaches that date).
 
 **How to check a day.** Hash the revealed record in canonical form (keys sorted, no spaces, UTF-8) and compare it to the
 commitment. The commitment's first commit shows when it was published, so the record existed then and was not changed
@@ -40,6 +39,5 @@ h = hashlib.sha256(json.dumps(rec, sort_keys=True, separators=(",", ":"), ensure
 print(h == com["sha256"])
 ```
 
-The archive page on the site runs the same check in your browser ("Verify").
 
 For information only. Not investment advice.
