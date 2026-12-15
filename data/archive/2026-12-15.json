@@ -56,5 +56,27 @@
   "qqq": -0.83,
   "spx": -1.3037
  },
- "run": "close"
+ "run": "close",
+ "corrections": [
+  {
+   "utc": "2026-12-15T21:16:05Z",
+   "position": 80.0,
+   "parts": {
+    "lt": 0.0,
+    "st": 80.0,
+    "short": 0.0
+   },
+   "run": "recheck"
+  }
+ ],
+ "correction": {
+  "utc": "2026-12-15T21:16:05Z",
+  "position": 80.0,
+  "parts": {
+   "lt": 0.0,
+   "st": 80.0,
+   "short": 0.0
+  },
+  "run": "recheck"
+ }
 }
