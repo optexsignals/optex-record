@@ -2008,5 +2008,19 @@
 "day": 0.11,
 "spx_day": -1.15,
 "n_orders": 0
+},
+{
+"asof": "2026-12-15",
+"next_session": "2026-12-16",
+"call": "no big call",
+"optex": 80.0,
+"net_target_next": 0.0,
+"net_next": 2.9,
+"lv_next": 26.7,
+"har_next": 3.3,
+"nq_next": -27.1,
+"day": -0.09,
+"spx_day": -1.29,
+"n_orders": 1
 }
 ]
