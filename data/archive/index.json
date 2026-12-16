@@ -252,5 +252,14 @@
   "provisional": true,
   "published_utc": "2026-12-15T21:00:15Z",
   "corrected_from": 90.0
+ },
+ {
+  "asof": "2026-12-16",
+  "position": 80.0,
+  "previous": 80.0,
+  "day": 1.5846,
+  "qqq_day": 1.98,
+  "provisional": true,
+  "published_utc": "2026-12-16T21:00:18Z"
  }
 ]
