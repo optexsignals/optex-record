@@ -1,0 +1,60 @@
+{
+ "model": "OptEx combined (LT 9 + ST)",
+ "asof": "2026-12-28",
+ "published_utc": "2026-12-28T21:00:20Z",
+ "preview": false,
+ "provisional": true,
+ "breadth": {
+  "source": "WSJ",
+  "asof": "3:45 PM EST 12/28/26",
+  "at_et": "2026-12-28T15:45",
+  "adv": 1158.0,
+  "dec": 1511.0,
+  "unc": 61.0,
+  "hi": 24.0,
+  "lo": 68.0,
+  "advr": 0.6789
+ },
+ "built_utc": "2026-12-28T21:00:52Z",
+ "fast": true,
+ "position": -100.0,
+ "previous": -100.0,
+ "previous_date": "2026-12-24",
+ "previous_since": "2026-12-17",
+ "last_change": {
+  "date": "2026-12-17",
+  "from": 80.0,
+  "to": -100.0
+ },
+ "position_lo": 0.0,
+ "previous_lo": 0.0,
+ "previous_since_lo": "2026-12-17",
+ "last_change_lo": {
+  "date": "2026-12-17",
+  "from": 80.0,
+  "to": 0.0
+ },
+ "shared_since": "2023-10-10",
+ "parts": {
+  "lt": 0.0,
+  "st": 0.0,
+  "short": -100.0
+ },
+ "parts_previous": {
+  "lt": 0.0,
+  "st": 0.0,
+  "short": -100.0
+ },
+ "lt_score": 0,
+ "lt_max": 9,
+ "st_score": 0,
+ "vol10": 26.5,
+ "qqq_close": 678.67,
+ "day": {
+  "model": 0.3187,
+  "model_lo": -0.0,
+  "qqq": -0.32,
+  "spx": -0.1608
+ },
+ "run": "close"
+}
