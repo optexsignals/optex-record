@@ -324,5 +324,14 @@
   "qqq_day": -0.32,
   "provisional": true,
   "published_utc": "2026-12-28T21:00:20Z"
+ },
+ {
+  "asof": "2026-12-29",
+  "position": -100.0,
+  "previous": -100.0,
+  "day": 0.582,
+  "qqq_day": -0.58,
+  "provisional": true,
+  "published_utc": "2026-12-29T21:00:17Z"
  }
 ]
